@@ -148,3 +148,5 @@
 2026-11-30 | Europe approves first targeted pill for pancreatic cancer after chemotherapy stops working
 2026-12-02 | Experimental drug beats standard infusion therapy in trial for rare nerve disease
 2026-12-04 | FDA approves first-ever treatment for a rare and aggressive brain cancer
+2026-12-05 | FDA approves first anti-CD20 therapy for systemic lupus erythematosus
+2026-12-05 | Europe's Gaia mission releases its most complete map of the Milky Way yet

@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "headline": "FDA approves first anti-CD20 therapy for systemic lupus erythematosus",
+      "summary": "The FDA approved Gazyva for adults with moderate to severe systemic lupus, the most common form of lupus, after a late-stage trial showed significantly more patients improved on the drug than on placebo. It is the first antibody of its kind approved for this disease.",
+      "why_it_matters": "It gives roughly two hundred thousand Americans with the most common form of lupus a meaningfully better treatment option.",
+      "topic": "medicine",
+      "source_name": "STAT News",
+      "url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/",
+      "date": "2026-12-04"
+    },
+    {
+      "headline": "Europe's Gaia mission releases its most complete map of the Milky Way yet",
+      "summary": "The European Space Agency's Gaia observatory published its fourth and most complete data release, covering five and a half years of observations of our galaxy. Astronomers say the dataset reveals previously hidden black holes and a large number of new planet candidates.",
+      "why_it_matters": "It hands astronomers worldwide a vastly richer public map of our galaxy to search for new discoveries for years to come.",
+      "topic": "science",
+      "source_name": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03929-9",
+      "date": "2026-12-02"
+    }
+  ]
+}
