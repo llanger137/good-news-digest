@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "headline": "Indonesia's HIV treatment coverage jumps by nearly 50 percent",
+      "summary": "Indonesia's HIV treatment coverage rose from 45 percent at the end of 2023 to 66 percent by October of this year, according to the health ministry. That is roughly seven percentage points of progress a year, compared with just one or two points a year in the prior decade.",
+      "why_it_matters": "The faster pace means many more people living with HIV are now getting the treatment that keeps them healthy and stops the virus from spreading.",
+      "topic": "health",
+      "source_name": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
+      "date": "2026-12-05"
+    },
+    {
+      "headline": "Death-rate gap between Black and white Americans has narrowed sharply",
+      "summary": "A new American Cancer Society study found that excess mortality among Black Americans fell by 56 percent for men and 68 percent for women between 1993 and 2023, mainly due to progress against cancer, heart disease, and HIV. Cancer was the single biggest driver of the gap in the early 1990s but ranked just sixth by 2023.",
+      "why_it_matters": "It shows a major racial health inequity closing substantially over three decades, which researchers call proof that such gaps are not inevitable.",
+      "topic": "health",
+      "source_name": "EurekAlert / American Cancer Society",
+      "url": "https://www.eurekalert.org/news-releases/1152853",
+      "date": "2026-11-23"
+    }
+  ]
+}
