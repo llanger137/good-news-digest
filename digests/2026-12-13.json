@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "headline": "Gene-editing therapy frees sickle cell patients from severe pain crises in pivotal trial",
+      "summary": "Beam Therapeutics reported that its one-time gene-editing treatment kept sickle cell disease patients free of severe pain episodes for at least a year in a pivotal trial. The company plans to ask the FDA to approve the therapy by the end of this year.",
+      "why_it_matters": "It could become the third approved gene therapy for sickle cell disease, giving more patients a potential one-time treatment instead of lifelong management.",
+      "topic": "medicine",
+      "source_name": "STAT News",
+      "url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/",
+      "date": "2026-12-12"
+    },
+    {
+      "headline": "Europe recommends the first drug to stop abnormal bone growth in a rare, disabling disease",
+      "summary": "Europe's medicines regulator recommended approving garetosmab, the first treatment in the European Union meant to prevent new bone from forming outside the skeleton in people with fibrodysplasia ossificans progressiva. The rare genetic disease had no way to stop this process until now.",
+      "why_it_matters": "People with this rare, severely disabling condition finally have an approved option to prevent its main source of damage.",
+      "topic": "medicine",
+      "source_name": "European Medicines Agency",
+      "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026",
+      "date": "2026-12-10"
+    },
+    {
+      "headline": "Gavi reverses vaccine funding cuts and adds dengue to its portfolio",
+      "summary": "The vaccine alliance Gavi reversed last year's cuts to its malaria, meningitis, cholera, measles and Japanese encephalitis programs, with a new two hundred fourteen million dollar malaria commitment restoring coverage to its original levels. The board also formally added a dengue vaccine to the programs it supports for lower income countries.",
+      "why_it_matters": "More children in lower income countries will keep getting protection against several deadly diseases that funding cuts had put at risk.",
+      "topic": "development",
+      "source_name": "Gavi, the Vaccine Alliance",
+      "url": "https://www.gavi.org/news/media-room/gavi-board-restores-support-critical-vaccine-programmes-deepens-investment-health",
+      "date": "2026-12-11"
+    }
+  ]
+}
