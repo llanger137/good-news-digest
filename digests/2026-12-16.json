@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "headline": "FDA approves the first multi-cancer detection blood test",
+      "summary": "The FDA approved Galleri, a blood test that can screen for many cancer types at once, including several that have no recommended screening today. It is for adults fifty and older and works alongside, not instead of, routine cancer screening.",
+      "why_it_matters": "Cancers like pancreatic and ovarian cancer are often caught late because no standard screening exists, so a single blood draw that can flag them earlier may help some patients start treatment sooner.",
+      "topic": "medicine",
+      "source_name": "FDA",
+      "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+      "date": "2026-12-15"
+    },
+    {
+      "headline": "FDA approves the first treatment for severe Sjögren's disease",
+      "summary": "The FDA approved Khondaya for adults with severe Sjögren's disease, a chronic autoimmune condition that attacks the glands that make saliva and tears and can also damage joints, lungs, kidneys, and nerves. Two trials found meaningful improvement across several affected organ systems compared with placebo.",
+      "why_it_matters": "No earlier medicine targeted the underlying cause of this disease, which affects one to four million Americans, mostly women, so this gives severe cases their first dedicated therapy.",
+      "topic": "medicine",
+      "source_name": "FDA",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+      "date": "2026-12-15"
+    },
+    {
+      "headline": "Europe recommends the first treatment for a rare bile duct disease",
+      "summary": "Europe's medicines regulator recommended approving Yorlivi for large-duct primary sclerosing cholangitis, a rare disease that scars the bile ducts and can lead to liver failure. In a trial of three hundred one patients, the drug improved liver markers in fifteen percent of patients compared with four percent on placebo.",
+      "why_it_matters": "No medicine is currently approved anywhere for this disease, so the recommendation points toward the first real treatment option for patients who otherwise face progressive liver damage.",
+      "topic": "health",
+      "source_name": "European Medicines Agency",
+      "url": "https://www.ema.europa.eu/en/news/new-medicine-rare-progressive-bile-duct-disease-recommended-authorisation",
+      "date": "2026-12-11"
+    }
+  ]
+}

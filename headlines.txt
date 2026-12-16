@@ -159,3 +159,6 @@
 2026-12-13 | Gene-editing therapy frees sickle cell patients from severe pain crises in pivotal trial
 2026-12-13 | Europe recommends the first drug to stop abnormal bone growth in a rare, disabling disease
 2026-12-13 | Gavi reverses vaccine funding cuts and adds dengue to its portfolio
+2026-12-16 | FDA approves the first multi-cancer detection blood test
+2026-12-16 | FDA approves the first treatment for severe Sjögren's disease
+2026-12-16 | Europe recommends the first treatment for a rare bile duct disease
