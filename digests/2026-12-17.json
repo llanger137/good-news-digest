@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "headline": "WHO certifies Bhutan malaria-free",
+      "summary": "The World Health Organization has certified Bhutan as malaria-free, after cases fell from nearly forty thousand at their peak in nineteen ninety four to zero local transmission since twenty twenty one. Bhutan is now the forty eighth country certified malaria-free by the WHO.",
+      "why_it_matters": "It is a durable public-health win built on cross-border cooperation and rapid detection, and it adds to a shrinking list of countries still fighting the disease.",
+      "topic": "health",
+      "source_name": "UN News / WHO",
+      "url": "https://news.un.org/en/story/2026/12/1169011",
+      "date": "2026-12-16"
+    },
+    {
+      "headline": "US life expectancy reaches a new all-time high",
+      "summary": "Life expectancy for the average American has continued to rebound after falling during the COVID pandemic and has now reached a new all-time high, according to the latest federal data. The improvement follows a record low death rate in the most recent year of data.",
+      "why_it_matters": "It confirms that the pandemic-era drop in US life expectancy has not just recovered but been surpassed, a broad signal of improving population health.",
+      "topic": "health",
+      "source_name": "NPR",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6078156/u-s-life-expectancy-hits-another-all-time-high",
+      "date": "2026-12-17"
+    }
+  ]
+}
