@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "headline": "FDA approves next-generation combination weight-loss drug Glemway",
+      "summary": "The FDA approved Glemway, a weekly injection from Novo Nordisk that pairs semaglutide with a new ingredient called cagrilintide, which targets the amylin hormone. It is the first approved obesity drug to work on that hormone pathway, with a launch planned for January.",
+      "why_it_matters": "It gives people with obesity a stronger weekly option that works on two different hormone pathways instead of just one.",
+      "topic": "medicine",
+      "source_name": "STAT News",
+      "url": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/",
+      "date": "2026-12-17"
+    },
+    {
+      "headline": "Supreme Court lets video privacy lawsuit against Paramount move forward",
+      "summary": "The Supreme Court ruled unanimously that a 1988 video privacy law can cover people whose viewing history was shared with Facebook through a hidden tracking tool, not only people who rented or subscribed to videos directly. The case now goes back to a lower court to continue.",
+      "why_it_matters": "It signals that decades-old privacy protections still apply when companies share people's data in new, digital ways.",
+      "topic": "democracy",
+      "source_name": "SCOTUSblog",
+      "url": "https://www.scotusblog.com/2026/12/supreme-court-allows-suit-over-data-sharing-based-on-decades-old-video-privacy-law-to-proceed/",
+      "date": "2026-12-09"
+    }
+  ]
+}
