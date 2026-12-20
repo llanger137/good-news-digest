@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "headline": "Three independent teams confirm record-high superconductivity at minus three degrees Celsius",
+      "summary": "Separate research groups in China and Germany each measured superconductivity at about minus three degrees Celsius in a lanthanum scandium hydrogen compound, a new temperature record. The material only works under enormous pressure, so it remains a scientific milestone rather than something usable today.",
+      "why_it_matters": "Independent confirmation by multiple labs makes this the most credible step yet toward superconductors that could someday work without extreme cooling.",
+      "topic": "science",
+      "source_name": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11367-w",
+      "date": "2026-12-16"
+    },
+    {
+      "headline": "Allen Institute releases an open 3D wiring map of the mouse brain",
+      "summary": "Researchers published a three dimensional map tracing the connections and shapes of about twenty five thousand neurons across the mouse brain, with the full data set made freely available online. It is described as a major step toward a complete wiring diagram of a mammal's brain.",
+      "why_it_matters": "Open access to brain wiring data at this scale lets scientists everywhere study how neural circuits form and how they break down in disease.",
+      "topic": "science",
+      "source_name": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11381-y",
+      "date": "2026-12-16"
+    },
+    {
+      "headline": "UN climate fund approves its first-ever payouts to disaster-hit countries",
+      "summary": "The Fund for Responding to Loss and Damage approved its first round of grants, worth about eighty four million dollars, for Jamaica, Somalia, Ivory Coast, Vanuatu and Armenia to recover from recent floods and hurricanes. It is the fund's first disbursement since it was created at a UN climate summit.",
+      "why_it_matters": "After years of delay, countries that did little to cause climate change are finally starting to receive money meant to help them rebuild after its disasters.",
+      "topic": "development",
+      "source_name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries",
+      "date": "2026-12-17"
+    }
+  ]
+}
