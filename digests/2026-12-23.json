@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "headline": "Seven-year trial finds bacteria-carrying mosquitoes cut dengue spread by 68 percent",
+      "summary": "Researchers in Brazil completed a seven-year randomized trial showing that releasing mosquitoes carrying a natural bacteria cut the spread of dengue and related viruses by about 68 percent in treated neighborhoods. The project, funded by Brazil's health ministry and the US National Institutes of Health, is one of the first large randomized trials to prove the method works at this scale.",
+      "why_it_matters": "Dengue is spreading to new regions as cities grow and the climate warms, and this approach could offer lasting protection without pesticides or a vaccine.",
+      "topic": "health",
+      "source_name": "NPR",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
+      "date": "2026-12-22"
+    },
+    {
+      "headline": "Global deaths from infectious disease have fallen by more than ten percent since 1990",
+      "summary": "A new study in The Lancet Infectious Diseases found that annual deaths from infectious disease worldwide dropped from 20.5 million in 1990 to 18.3 million in 2023, driven largely by vaccines. Measles deaths fell 87 percent and rotavirus deaths fell about 78 percent over that period.",
+      "why_it_matters": "The findings confirm that decades of vaccination and public health investment are saving millions of lives a year, even as newer threats like drug resistant bacteria emerge.",
+      "topic": "health",
+      "source_name": "The Lancet Infectious Diseases, via STAT News",
+      "url": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/",
+      "date": "2026-12-22"
+    },
+    {
+      "headline": "FDA approves Gilead's new cell therapy for advanced multiple myeloma",
+      "summary": "The FDA granted accelerated approval to Gilead's anito-cel, sold as Zenddmya, a new engineered immune cell therapy for patients with multiple myeloma who have already tried at least three other treatments. It becomes only the second such therapy on the market, giving heavily treated patients another option.",
+      "why_it_matters": "More competition among advanced cell therapies can improve access and eventually lower prices for patients who have run out of other treatment options.",
+      "topic": "medicine",
+      "source_name": "STAT News",
+      "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/",
+      "date": "2026-12-22"
+    }
+  ]
+}
