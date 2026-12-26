@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "headline": "Italy establishes a second wild population of its rarest native deer",
+      "summary": "Italy's Mesola red deer had fallen to fewer than three hundred animals, all confined to a single fenced forest, but conservationists have now built a second free ranging population in the mountains of Calabria. Deer released there over the past three years are breeding successfully in the wild, and survival rates have improved with each new release.",
+      "why_it_matters": "The project gives this genetically unique and critically endangered deer subspecies a real chance to recover beyond one vulnerable population.",
+      "topic": "environment",
+      "source_name": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/26/italy-how-operation-red-deer-bringing-back-endemic-species-rewilding-aoe",
+      "date": "2026-12-26"
+    },
+    {
+      "headline": "New antibody drug doubles time without progression in triple negative breast cancer",
+      "summary": "In a phase three trial of more than five hundred patients, the antibody drug sacituzumab tirumotecan more than doubled the time before tumors started growing again compared with standard chemotherapy, from six months to about twelve months. It also shrank tumors in more patients than chemotherapy did.",
+      "why_it_matters": "Triple negative breast cancer is especially aggressive and hard to treat, so a drug that meaningfully delays progression as a first treatment could become a new standard of care.",
+      "topic": "medicine",
+      "source_name": "New England Journal of Medicine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158512/",
+      "date": "2026-12-09"
+    }
+  ]
+}
