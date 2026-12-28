@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "headline": "Namibia eliminates trachoma as a public health problem",
+      "summary": "The World Health Organization has validated Namibia as having eliminated trachoma, the world's leading infectious cause of blindness. The country reached the milestone without a dedicated elimination program by folding surveillance and treatment into its regular health services.",
+      "why_it_matters": "Namibia becomes the sixty seventh country worldwide to eliminate at least one neglected tropical disease, part of a broader global drop in trachoma risk from one and a half billion people in 2002 to ninety two million this year.",
+      "topic": "health",
+      "source_name": "World Health Organization",
+      "url": "https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem",
+      "date": "2026-12-02"
+    },
+    {
+      "headline": "Guyana eliminates mother to child transmission of HIV and syphilis",
+      "summary": "The World Health Organization has certified Guyana for eliminating mother to child transmission of both HIV and syphilis, after the country sustained high testing and treatment coverage for pregnant women. It is the sixteenth country or territory in Latin America and the Caribbean to reach this status.",
+      "why_it_matters": "The certification shows that routine antenatal testing and treatment can all but stop a preventable form of transmission, even in a country with limited health resources.",
+      "topic": "health",
+      "source_name": "UNAIDS",
+      "url": "https://www.unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2026/december/20261201_PS_Guyana_emtct",
+      "date": "2026-12-01"
+    },
+    {
+      "headline": "Europe recommends the first drug to stop new bone growth outside the skeleton in a rare disease",
+      "summary": "The European Medicines Agency's drug committee recommended approval of garetosmab for fibrodysplasia ossificans progressiva, a rare genetic condition where bone forms in muscles and connective tissue and gradually locks joints in place. It would be the first medicine in the European Union aimed at preventing that abnormal bone growth, rather than only managing symptoms.",
+      "why_it_matters": "People with this disabling and currently untreatable condition would gain a therapy that targets the disease process itself instead of just easing its effects.",
+      "topic": "medicine",
+      "source_name": "European Medicines Agency",
+      "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026",
+      "date": "2026-12-11"
+    }
+  ]
+}
